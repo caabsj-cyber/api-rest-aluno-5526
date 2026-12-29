@@ -1,6 +1,6 @@
 from app import app
 
-ALUNO_ID_ESPERADO = "aluno-0000"
+ALUNO_ID_ESPERADO = "aluno-5526"
 
 
 def test_health_endpoint():
